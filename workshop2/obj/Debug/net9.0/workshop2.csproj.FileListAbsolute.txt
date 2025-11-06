@@ -1,0 +1,15 @@
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/bin/Debug/net9.0/workshop2
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/bin/Debug/net9.0/workshop2.deps.json
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/bin/Debug/net9.0/workshop2.runtimeconfig.json
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/bin/Debug/net9.0/workshop2.dll
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/bin/Debug/net9.0/workshop2.pdb
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.AssemblyInfoInputs.cache
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.AssemblyInfo.cs
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.csproj.CoreCompileInputs.cache
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.sourcelink.json
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.dll
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/refint/workshop2.dll
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.pdb
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/workshop2.genruntimeconfig.cache
+/Users/abishekkiller123gmail.com/RiderProjects/workshop2/workshop2/obj/Debug/net9.0/ref/workshop2.dll
